@@ -25,6 +25,13 @@ Minha formação em Administração também contribui com visão de processos, o
 
 ## 📌 Projetos em destaque
 
+### 🤖 Achadinhos & Promoções — Robô de Ofertas
+Projeto real de automação com **JavaScript, Node.js, Cloudflare Workers, D1, Docker e integração ao WhatsApp**. Desenvolvi busca programada, validação de preço e origem, fila de agendamento, filtros de segurança e diagnóstico de consumo do banco de dados.
+
+📘 **[Ver estudo de caso público, arquitetura e ilustração do painel](https://github.com/Guilherme-code10/achadinhos-promocoes/tree/main/docs/portfolio-robo-achadinhos)**
+
+_O código operacional e as credenciais são privados; a documentação pública descreve as decisões técnicas._
+
 ### 💰 Meu App Financeiro
 Aplicação de gerenciamento financeiro com Node.js, Express, Supabase e integração com Open Finance.
 
