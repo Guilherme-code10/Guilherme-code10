@@ -23,11 +23,11 @@ Crio sites que facilitam o dia a dia de quem vende: catálogo com pedido no What
 
 ### 👑 Mr.King — Loja de moda masculina plus size
 Site para loja de moda plus size com **catálogo online, integração com WhatsApp, painel administrativo com login, upload de imagens no Supabase Storage, registro de leads e provador virtual**.
-🔗 [Ver repositório](https://github.com/Guilherme-code10/MrKing)
+🌐 [Ver site online](https://guilherme-code10.github.io/MrKing/) · 🔗 [Ver repositório](https://github.com/Guilherme-code10/MrKing)
 
 ### 🏠 Imóveis em Movimento — Apresentações imobiliárias
 Site demonstrativo para corretores, com **vitrine pesquisável de imóveis, página individual de cada imóvel, vídeos animados a partir de fotos e painel de cadastro**.
-🔗 [Ver repositório](https://github.com/Guilherme-code10/portfolio-imoveis-em-movimento)
+🌐 [Ver site online](https://guilherme-code10.github.io/portfolio-imoveis-em-movimento/) · 🔗 [Ver repositório](https://github.com/Guilherme-code10/portfolio-imoveis-em-movimento)
 
 ### 🤖 Achadinhos & Promoções — Robô de ofertas
 Projeto real de automação com **JavaScript, Node.js, Cloudflare Workers, D1, Docker e integração ao WhatsApp**: busca programada, validação de preço e origem, fila de agendamento, filtros de segurança e diagnóstico de consumo do banco de dados.
