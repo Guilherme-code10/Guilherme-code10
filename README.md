@@ -1,67 +1,72 @@
-# 👋 Olá, eu sou Guilherme Augusto Morais
+# 👋 Olá, eu sou Guilherme Augusto
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e **Administração**, com interesse em desenvolvimento de software, tecnologia e soluções aplicadas ao negócio.
+**Desenvolvedor de sites e lojas virtuais para pequenos negócios** · Guarulhos/SP
 
-Tenho desenvolvido projetos práticos com **JavaScript, HTML, CSS, Node.js, APIs, banco de dados, Git e GitHub**, buscando transformar o aprendizado em aplicações reais.
+Crio sites que facilitam o dia a dia de quem vende: catálogo com pedido no WhatsApp, agendamento online, pedido de orçamento organizado e painel para o próprio cliente atualizar os produtos.
 
-## 🚀 Tecnologias e ferramentas
+🌐 **Portfólio:** https://guilherme-code10.github.io/guilherme-augusto-portfolio/
+💼 **LinkedIn:** https://www.linkedin.com/in/guilherme-augusto-morais/
 
-- JavaScript
-- Node.js
-- HTML5
-- CSS3
-- APIs REST
-- Supabase
-- Banco de Dados
-- Git e GitHub
-- Responsividade
-- Metodologias ágeis
+---
 
-## 💼 Experiência
+## 🛠️ O que eu faço
 
-Atuo na área de **TI e suporte técnico**, com experiência em Help Desk, hardware, software, acessos e infraestrutura.
-
-Minha formação em Administração também contribui com visão de processos, organização, gestão e tomada de decisão.
+- **Lojas virtuais e catálogos** com pedido no WhatsApp, Pix e cartão (Nuvemshop, Loja Integrada ou sob medida)
+- **Sites para salões, estúdios e barbearias** com serviços, valores, galeria e agendamento
+- **Sites para prestadores de serviço** com formulário de orçamento
+- **Landing pages** em WordPress/Elementor ou código próprio
+- **Painéis administrativos** com login, cadastro de produtos e upload de imagens (Supabase)
+- **Automações e integrações** com APIs e WhatsApp
+- **Configuração no Google** (Perfil da Empresa, Search Console) e SEO básico
 
 ## 📌 Projetos em destaque
 
-### 🤖 Achadinhos & Promoções — Robô de Ofertas
-Projeto real de automação com **JavaScript, Node.js, Cloudflare Workers, D1, Docker e integração ao WhatsApp**. Desenvolvi busca programada, validação de preço e origem, fila de agendamento, filtros de segurança e diagnóstico de consumo do banco de dados.
+### 👑 Mr.King — Loja de moda masculina plus size
+Site para loja de moda plus size com **catálogo online, integração com WhatsApp, painel administrativo com login, upload de imagens no Supabase Storage, registro de leads e provador virtual**.
+🔗 [Ver repositório](https://github.com/Guilherme-code10/MrKing)
 
-📘 **[Ver estudo de caso público, arquitetura e ilustração do painel](https://github.com/Guilherme-code10/achadinhos-promocoes/tree/main/docs/portfolio-robo-achadinhos)**
+### 🏠 Imóveis em Movimento — Apresentações imobiliárias
+Site demonstrativo para corretores, com **vitrine pesquisável de imóveis, página individual de cada imóvel, vídeos animados a partir de fotos e painel de cadastro**.
+🔗 [Ver repositório](https://github.com/Guilherme-code10/portfolio-imoveis-em-movimento)
 
+### 🤖 Achadinhos & Promoções — Robô de ofertas
+Projeto real de automação com **JavaScript, Node.js, Cloudflare Workers, D1, Docker e integração ao WhatsApp**: busca programada, validação de preço e origem, fila de agendamento, filtros de segurança e diagnóstico de consumo do banco de dados.
+📘 [Ver estudo de caso, arquitetura e painel](https://github.com/Guilherme-code10/achadinhos-promocoes/tree/main/docs/portfolio-robo-achadinhos)
 _O código operacional e as credenciais são privados; a documentação pública descreve as decisões técnicas._
 
 ### 💰 Meu App Financeiro
-Aplicação de gerenciamento financeiro com Node.js, Express, Supabase e integração com Open Finance.
+Aplicação de gestão financeira com **Node.js, Express, Supabase e integração com Open Finance**.
+🔗 [Ver repositório](https://github.com/Guilherme-code10/meu-app-financeiro)
 
-🔗 https://github.com/Guilherme-code10/meu-app-financeiro
+### 🌷 Brbeauty — Organizador para criadora de conteúdo
+Organizador de tarefas, clientes e produção de conteúdo para iPhone, iPad e desktop, em **HTML, CSS e JavaScript puro**, com salvamento automático.
+🔗 [Ver repositório](https://github.com/Guilherme-code10/rotina-da-rafa)
 
-### ✈️ Jornada Viagens
-Site responsivo desenvolvido durante a formação Front-end da Alura, com múltiplas páginas e adaptação para mobile, tablet e desktop.
+### 🌊 Entre Nessa Onda — Gestão de voluntários
+Sistema web para organizar voluntários, escalas e ações sociais de um projeto que atende crianças da comunidade.
+🔗 [Ver repositório](https://github.com/Guilherme-code10/entre-nessa-onda)
 
-🔗 https://github.com/Guilherme-code10/jornada-viagens
+<details>
+<summary>📚 Projetos de estudo</summary>
 
-### 📊 Sales Insights
-Projeto de análise de dados de vendas utilizando Python, Pandas e Matplotlib.
+- [Jornada Viagens](https://github.com/Guilherme-code10/jornada-viagens) — site responsivo (formação Front-end Alura)
+- [Ateliê Costurando Amor](https://guilherme-code10.github.io/atelie-costurando-amor/) — site para ONG fictícia
+- [Sales Insights](https://github.com/Guilherme-code10/Sales-Insights) — análise de vendas com Python, Pandas e Matplotlib
+- [Fokus](https://github.com/Guilherme-code10/Fokus) — app de produtividade e foco
 
-🔗 https://github.com/Guilherme-code10/Sales-Insights
+</details>
 
-### 🧵 Ateliê Costurando Amor
-Projeto web desenvolvido para uma ONG fictícia, com foco em interface, responsividade e experiência do usuário.
+## 🚀 Tecnologias
 
-🔗 https://github.com/Guilherme-code10/atelie-costurando-amor
+JavaScript · Node.js · Express · HTML5 · CSS3 · APIs REST · Supabase · PostgreSQL · Cloudflare Workers · Docker · Git e GitHub · WordPress · Nuvemshop · Design responsivo · SEO
 
-### ⏱️ Fokus
-Aplicação de produtividade para gerenciamento de tarefas e foco.
+## 🎓 Formação
 
-🔗 https://github.com/Guilherme-code10/Fokus
+- Análise e Desenvolvimento de Sistemas
+- Administração — visão de processos, organização e do lado do negócio de cada cliente
+- Experiência em TI e suporte técnico (Help Desk, hardware, software, acessos e infraestrutura)
 
-## 🎯 Objetivo
+## 📫 Vamos conversar?
 
-Continuar evoluindo na área de tecnologia, desenvolver projetos cada vez mais completos e ampliar minha experiência profissional em desenvolvimento e sistemas.
-
-## 📫 Contato
-
-- LinkedIn: https://www.linkedin.com/in/guilherme-augusto-morais/
-- GitHub: https://github.com/Guilherme-code10
+Precisa de um site, loja virtual ou automação para o seu negócio?
+👉 Me chama no [LinkedIn](https://www.linkedin.com/in/guilherme-augusto-morais/) ou veja meu [portfólio](https://guilherme-code10.github.io/guilherme-augusto-portfolio/).
